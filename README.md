@@ -28,7 +28,7 @@ I'm a student at BYU-Idaho pursuing a Bachelors in Computer Science with a minor
 - 💼 [LinkedIn](https://www.linkedin.com/in/jarom-bradshaw)
 - 📧 jarombrads@gmail.com
 
-<img src="https://github.com/jarom-bradshaw/jarom-bradshaw/assets/156943555/16b9ddf3-b5f3-4b88-ba08-a9f035a5fb5a" alt="Profile" width="400" />
+<!-- <img src="https://github.com/jarom-bradshaw/jarom-bradshaw/assets/156943555/16b9ddf3-b5f3-4b88-ba08-a9f035a5fb5a" alt="Profile" width="400" /> -->
 
 ---
 
