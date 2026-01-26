@@ -24,7 +24,7 @@ I'm a student at BYU-Idaho pursuing a Bachelors in Computer Science with a minor
 - **Data Engineering**: Working with large datasets and creating data visualization tools
 
 ### 🔗 Links
-- 🌐 [Portfolio Website](https://your-netlify-url.netlify.app)
+- 🌐 [Portfolio Website](https://jarom-bradshaw.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/jarom-bradshaw)
 - 📧 jarombrads@gmail.com
 
