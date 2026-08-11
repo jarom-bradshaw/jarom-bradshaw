@@ -20,14 +20,16 @@ I'm a software engineer with a Bachelors in Computer Science with a minor in Sta
 
 ### 📊 What I Do
 - **Full-Stack Development**: Building web and mobile applications
-  - BYU-I (System Developer / SWE)
-  - Space Dynamics Laboratory (SWE Intern)
-  - General Freelance Work (Freelancer - Mostly through private funnels, working on developing a presence on Upwork.
+- BYU-I (System Developer / SWE)
+- Space Dynamics Laboratory (SWE Intern)
+- General Freelance Work (Freelancer - Mostly through private funnels, working on developing a presence on Upwork.
+
 - **Data Engineering**: Working with large datasets and creating data visualization tools
-  - Hill Air Force Base (Student Data Scientist)
-  - Smart ETA Technologies (Student Data Scientist)
+- Hill Air Force Base (Student Data Scientist)
+- Smart ETA Technologies (Student Data Scientist)
+
 - **General IT Work**:
-  - Church of Jesus Christ (Technology Secretary)
+- Church of Jesus Christ (Technology Secretary)
 
 ### 🔗 Links
 - 🌐 [Portfolio Website](https://jarom-bradshaw.com)
