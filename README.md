@@ -1,8 +1,8 @@
 # Hi there, I'm Jarom Bradshaw 👋
 
-**Software Developer** | **Data Engineer** | **ML Engineer**
+**Software Developer** | **Data Engineer** 
 
-I'm a student at BYU-Idaho pursuing a Bachelors in Computer Science with a minor in Statistics. I'm passionate about building scalable solutions that solve real-world problems.
+I'm a software engineer with a Bachelors in Computer Science with a minor in Statistics. I'm passionate about working with customers first to fix their problems and to balance personal research and reaching out to others when working on interesting and very difficult problems
 
 ### 🚀 Current Work
 - **Software Developer** at Hill Air Force Base (Remote)
@@ -19,9 +19,15 @@ I'm a student at BYU-Idaho pursuing a Bachelors in Computer Science with a minor
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
 ### 📊 What I Do
-- **Full-Stack Development**: Building web and mobile applications with modern frameworks
-- **Machine Learning**: Developing AI-powered solutions to improve efficiency
+- **Full-Stack Development**: Building web and mobile applications
+  BYU-I (System Developer / SWE)
+  Space Dynamics Laboratory (SWE Intern)
+  General Freelance Work (Freelancer - Mostly through private funnels, working on developing a presence on Upwork.
 - **Data Engineering**: Working with large datasets and creating data visualization tools
+  Hill Air Force Base (Student Data Scientist)
+  Smart ETA Technologies (Student Data Scientist)
+- **General IT Work**:
+  Church of Jesus Christ (Technology Secretary)
 
 ### 🔗 Links
 - 🌐 [Portfolio Website](https://jarom-bradshaw.com)
