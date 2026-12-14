@@ -10,13 +10,7 @@ I'm a software engineer with a Bachelors in Computer Science with a minor in Sta
 - Saved **1,000+ hours** of staffing work through automations
 
 ### 💻 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jarom-bradshaw&layout=compact)
 
 ### 📊 What I Do
 - **Full-Stack Development**: Building web and mobile applications
